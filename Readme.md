@@ -1,8 +1,18 @@
 # Vikum Kalhara Portfolio
 
+<img width="1748" height="888" alt="image" src="https://github.com/user-attachments/assets/09fa3657-c1d8-4940-b30b-68f748752ee1" />
+
+
 A responsive personal portfolio website for Vikum Kalhara Chandrathilaka, a BICT (Hons) undergraduate and full-stack developer based in Sri Lanka.
 
-**Live site:** https://vikumkalhara.shop/
+**Live site:** https://vikumkalhara.free.nf/
+
+<img width="1083" height="898" alt="image" src="https://github.com/user-attachments/assets/a9e42d79-70e1-402f-aa36-781a48ca90c3" />
+<img width="1482" height="687" alt="image" src="https://github.com/user-attachments/assets/9edab859-93a8-4870-9d5d-b11f58d68210" />
+<img width="1520" height="708" alt="image" src="https://github.com/user-attachments/assets/38472aa8-9006-42cd-a4a3-6511cfa642c8" />
+<img width="1470" height="897" alt="image" src="https://github.com/user-attachments/assets/692e2b9a-68fb-4a03-a3cc-8eef0ff2cde9" />
+<img width="1737" height="877" alt="image" src="https://github.com/user-attachments/assets/0a883ca1-c67b-4585-890a-4516a27b05aa" />
+
 
 ## Highlights
 
