@@ -1,0 +1,60 @@
+{
+  "freelanceDesign": {
+    "title": "Freelance Graphic Designer",
+    "company": "Fiverr",
+    "duration": "Ongoing",
+    "description": "Working as a freelance graphic designer on Fiverr, delivering creative solutions across branding, flyer design, poster creation, and digital media. Expertise in creating professional designs that meet client specifications and exceed expectations.",
+    "images": [
+      {
+        "id": 1,
+        "url": "https://lh3.googleusercontent.com/d/1GmokLHAxRb6LgXWVTESut42ybZQMUq8w",
+        "alt": "Graphic design portfolio 4",
+        "title": "Social Media Graphics"
+      },
+      {
+        "id": 2,
+        "url": "../pic/f1.png",
+        "alt": "Graphic design portfolio 1",
+        "title": "Professional Flyer Design"
+      },
+      {
+        "id": 3,
+        "url": "../pic/f2.png",
+        "alt": "Graphic design portfolio 2",
+        "title": "Brand Identity Package"
+      },
+      {
+        "id": 4,
+        "url": "../pic/f3.jpeg",
+        "alt": "Graphic design portfolio 3",
+        "title": "Social Media Graphics"
+      }
+    ]
+  },
+  "barista": {
+    "title": "Barista & Crew Member",
+    "company": "U and I Coffee Shop, The FAB",
+    "duration": "Full-Time",
+    "description": "During my tenure at U and I Coffee Shop (The FAB, Colombo 03), I mastered coffee making, beverage crafting, and latte art. Skilled in customer service, teamwork, time management, and maintaining high standards of cleanliness and food safety protocols.",
+    "images": [
+      {
+        "id": 1,
+        "url": "../pic/c1 (1).jpg",
+        "alt": "Coffee making experience 1",
+        "title": "Latte Art Creation"
+      },
+      {
+        "id": 2,
+        "url": "../pic/c1 (3).jpg",
+        "alt": "Coffee making experience 2",
+        "title": "Professional Service"
+      },
+      {
+        "id": 3,
+        "url": "../pic/c1 (2).jpg",
+        "alt": "Coffee making experience 3",
+        "title": "Team Collaboration"
+      }
+    ]
+  }
+}

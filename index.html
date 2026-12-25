@@ -1,0 +1,1489 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes, viewport-fit=cover"
+    />
+    <!-- Mobile Web App Capable -->
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta
+      name="apple-mobile-web-app-status-bar-style"
+      content="black-translucent"
+    />
+    <meta name="apple-mobile-web-app-title" content="Vikum Kalhara" />
+    <!-- Mobile Theme Colors -->
+    <meta name="theme-color" content="#030305" />
+    <meta name="msapplication-navbutton-color" content="#030305" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="#030305" />
+    <!-- Touch Icons -->
+    <link rel="apple-touch-icon" sizes="180x180" href="pic/logo.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="pic/logo.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="pic/logo.png" />
+    <!-- Mobile Performance -->
+    <meta name="format-detection" content="telephone=yes" />
+    <meta name="format-detection" content="address=no" />
+    <meta http-equiv="x-ua-compatible" content="ie=edge" />
+    <meta http-equiv="Content-Language" content="en" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+    <!-- CRITICAL INLINE CSS FOR MOBILE - NEW UI -->
+    <style>
+      @media only screen and (max-width: 768px) {
+        /* Hide desktop navbar completely on mobile */
+        .navbar {
+          display: none !important;
+          visibility: hidden !important;
+        }
+        /* Show mobile top bar */
+        .mobile-top-bar {
+          display: flex !important;
+        }
+        /* Hero section mobile layout */
+        .hero {
+          padding: 80px 5% 40px 5% !important;
+          display: flex !important;
+          flex-direction: column !important;
+          align-items: center !important;
+          gap: 30px !important;
+        }
+        .hero-visual {
+          order: 1 !important;
+          width: 100% !important;
+          max-width: 300px !important;
+          margin: 0 auto 20px auto !important;
+        }
+        .hero-content {
+          order: 2 !important;
+          text-align: center !important;
+          width: 100% !important;
+        }
+        .carousel-3d-container {
+          width: 280px !important;
+          height: 280px !important;
+          margin: 0 auto !important;
+        }
+        .glowing-orb {
+          display: none !important;
+        }
+      }
+      @media only screen and (max-width: 480px) {
+        html,
+        body {
+          max-width: 100vw !important;
+          overflow-x: hidden !important;
+        }
+        .hero {
+          padding: 70px 4% 30px 4% !important;
+        }
+        .carousel-3d-container {
+          width: 240px !important;
+          height: 240px !important;
+        }
+        .hero-content h1 {
+          font-size: 1.75rem !important;
+        }
+        .hero-content h3 {
+          font-size: 0.65rem !important;
+        }
+        .hero-content p {
+          font-size: 0.85rem !important;
+        }
+        .hero-btns {
+          flex-direction: column !important;
+          gap: 10px !important;
+        }
+        .btn-primary,
+        .btn-secondary {
+          width: 100% !important;
+          padding: 12px 20px !important;
+        }
+      }
+    </style>
+
+    <!-- Primary Meta Tags -->
+    <title>
+      Vikum Kalhara | Full Stack Developer, UI/UX Designer & Graphic Artist in
+      Sri Lanka
+    </title>
+    <meta
+      name="title"
+      content="Vikum Kalhara | Full Stack Developer, UI/UX Designer & Graphic Artist in Sri Lanka"
+    />
+    <meta
+      name="description"
+      content="Vikum Kalhara Chandrathilaka - BICT (Hons) undergraduate at Rajarata University, specializing in Full Stack Development, UI/UX Design, Flutter, PHP, and Graphic Design. MS Club Design Team Leader, IEEE member, and freelance designer on Fiverr."
+    />
+    <meta
+      name="keywords"
+      content="vikum kalhara, vikumkalhara, vikum kalhara chandrathilaka, full stack developer sri lanka, ui/ux designer sri lanka, flutter developer, php developer, graphic designer sri lanka, web developer rajarata university, bict undergraduate, ms club rajarata, ieee rajarata, fiverr graphic designer, freelance designer sri lanka, mobile app developer, website designer, portfolio vikum kalhara, chandrathilaka, rajarata university student, extru exhibition, slug 2025 medals designer"
+    />
+    <meta name="author" content="Vikum Kalhara Chandrathilaka" />
+    <meta
+      name="robots"
+      content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    />
+    <meta name="googlebot" content="index, follow" />
+    <meta name="bingbot" content="index, follow" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://vikumkalhara.shop/" />
+    <meta
+      property="og:title"
+      content="Vikum Kalhara | Full Stack Developer, UI/UX Designer & Graphic Artist"
+    />
+    <meta
+      property="og:description"
+      content="Explore the portfolio of Vikum Kalhara - Full Stack Developer, UI/UX Designer, and Creative Technologist specializing in Flutter, PHP, and Graphic Design."
+    />
+    <meta property="og:image" content="https://vikumkalhara.shop/pic/vkc.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Vikum Kalhara - Portfolio" />
+    <meta property="og:site_name" content="Vikum Kalhara Portfolio" />
+    <meta property="og:locale" content="en_US" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://vikumkalhara.shop/" />
+    <meta
+      name="twitter:title"
+      content="Vikum Kalhara | Full Stack Developer & Designer"
+    />
+    <meta
+      name="twitter:description"
+      content="BICT (Hons) undergraduate specializing in Full Stack Development, UI/UX Design, Flutter, PHP, and Graphic Design."
+    />
+    <meta
+      name="twitter:image"
+      content="https://vikumkalhara.shop/pic/vkc.png"
+    />
+    <meta name="twitter:creator" content="@VikumDev" />
+
+    <!-- Additional SEO Meta Tags -->
+    <meta name="rating" content="General" />
+    <meta name="distribution" content="global" />
+    <meta name="revisit-after" content="7 days" />
+    <meta name="language" content="English" />
+    <meta name="geo.region" content="LK" />
+    <meta name="geo.placename" content="Sri Lanka" />
+    <meta name="geo.position" content="7.8731;80.7718" />
+
+    <!-- Favicon and Icons -->
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="https://www.vikumkalhara.shop/icons/apple-touch-icon.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="https://www.vikumkalhara.shop/icons/favicon-32x32.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="https://www.vikumkalhara.shop/icons/favicon-16x16.png"
+    />
+    <link
+      rel="shortcut icon"
+      href="https://www.vikumkalhara.shop/icons/favicon.ico"
+    />
+    <meta name="msapplication-TileColor" content="#2b5797" />
+    <meta name="theme-color" content="#00215b" />
+
+    <!-- Canonical Link - Single Page Application -->
+    <link rel="canonical" href="https://vikumkalhara.shop/" />
+
+    <!-- Fragment Identifier Handling (Tell Google all anchor links point to same page) -->
+    <meta name="fragment" content="!" />
+
+    <!-- Alternate URLs -->
+    <link rel="alternate" href="https://vikumkalhara.shop/" hreflang="en" />
+    <link rel="alternate" href="https://www.vikumkalhara.shop/" hreflang="en" />
+
+    <!-- Preconnect for Performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="dns-prefetch" href="https://fonts.googleapis.com" />
+    <link rel="dns-prefetch" href="https://unpkg.com" />
+    <link rel="dns-prefetch" href="https://cdn.jsdelivr.net" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Icons -->
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+    <!-- Animate.css -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+    />
+
+    <!-- CRITICAL: Mobile Force CSS (Must load FIRST!) -->
+    <link rel="stylesheet" href="css/mobile-force.css" />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+
+    <!-- Enhanced Structured Data (Schema.org) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Vikum Kalhara Chandrathilaka",
+        "alternateName": "Vikum Kalhara",
+        "url": "https://vikumkalhara.shop",
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://vikumkalhara.shop/pic/vkc.png",
+          "width": 400,
+          "height": 400
+        },
+        "jobTitle": "Full Stack Developer & UI/UX Designer",
+        "worksFor": {
+          "@type": "EducationalOrganization",
+          "name": "Rajarata University of Sri Lanka",
+          "department": "Faculty of Technology"
+        },
+        "alumniOf": {
+          "@type": "EducationalOrganization",
+          "name": "Rajarata University of Sri Lanka"
+        },
+        "email": "Vikumkalhara16@gmail.com",
+        "telephone": "+94771899076",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "LK",
+          "addressLocality": "Sri Lanka"
+        },
+        "description": "BICT (Hons) undergraduate, Full Stack Developer, UI/UX Designer, and Creative Technologist specializing in Flutter, PHP, and Graphic Design. MS Club Design Team Leader and IEEE member.",
+        "knowsAbout": [
+          "Full Stack Development",
+          "UI/UX Design",
+          "Flutter",
+          "PHP",
+          "JavaScript",
+          "Graphic Design",
+          "Mobile App Development",
+          "Web Development",
+          "Figma",
+          "Git"
+        ],
+        "sameAs": [
+          "https://github.com/Sl-master123",
+          "https://www.linkedin.com/in/vikum-kalhara-b5bb30283",
+          "https://www.facebook.com/share/1DNMBqMoML/",
+          "https://www.instagram.com/vikum_kalhara",
+          "https://x.com/VikumDev",
+          "https://www.tiktok.com/@vikum_kalhara1",
+          "https://www.fiverr.com/vikumkalhara1"
+        ],
+        "memberOf": [
+          {
+            "@type": "Organization",
+            "name": "Microsoft Club - Rajarata University"
+          },
+          {
+            "@type": "Organization",
+            "name": "IEEE Rajarata Branch"
+          },
+          {
+            "@type": "Organization",
+            "name": "FOT Media Unit"
+          }
+        ]
+      }
+    </script>
+
+    <!-- Website Schema -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "Vikum Kalhara Portfolio",
+        "url": "https://vikumkalhara.shop",
+        "description": "Official portfolio website of Vikum Kalhara Chandrathilaka showcasing Full Stack Development, UI/UX Design, and Graphic Design projects.",
+        "author": {
+          "@type": "Person",
+          "name": "Vikum Kalhara Chandrathilaka"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": "https://vikumkalhara.shop/?s={search_term_string}",
+          "query-input": "required name=search_term_string"
+        }
+      }
+    </script>
+
+    <!-- BreadcrumbList Schema -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://vikumkalhara.shop/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Education",
+            "item": "https://vikumkalhara.shop/#education"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Clubs",
+            "item": "https://vikumkalhara.shop/#collaborations"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Events",
+            "item": "https://vikumkalhara.shop/#events"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "Sports",
+            "item": "https://vikumkalhara.shop/#sports"
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "name": "Work",
+            "item": "https://vikumkalhara.shop/#work"
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "name": "Contact",
+            "item": "https://vikumkalhara.shop/#contact"
+          }
+        ]
+      }
+    </script>
+
+    <!-- ProfilePage Schema -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfilePage",
+        "mainEntity": {
+          "@type": "Person",
+          "name": "Vikum Kalhara Chandrathilaka",
+          "url": "https://vikumkalhara.shop"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <!-- Modern Loading Screen -->
+    <div id="loader" class="loader-wrapper">
+      <div class="loader-content">
+        <div class="loader-logo">
+          <img src="../pic/vkc.png" alt="Logo" />
+        </div>
+        <div class="loader-bar">
+          <div class="loader-progress"></div>
+        </div>
+        <p class="loader-text">Loading Experience...</p>
+      </div>
+    </div>
+
+    <!-- Particles Background -->
+    <div id="particles-js"></div>
+
+    <!-- Background Elements -->
+    <div class="mesh-gradient-1"></div>
+    <div class="mesh-gradient-2"></div>
+    <div class="noise-overlay"></div>
+
+    <!-- Mobile-Only Top Bar -->
+    <div class="mobile-top-bar">
+      <div class="mobile-logo">
+        <img src="../pic/vkc.png" alt="VK Logo" />
+        <span class="mobile-logo-text">VK<span class="cyan">.</span></span>
+      </div>
+      <button
+        class="mobile-menu-btn"
+        id="mobileMenuBtn"
+        aria-label="Toggle mobile menu"
+      >
+        <div class="menu-icon">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </button>
+    </div>
+
+    <!-- Mobile Full Screen Menu -->
+    <div class="mobile-fullscreen-menu" id="mobileFullscreenMenu">
+      <div class="mobile-menu-bg"></div>
+      <ul class="mobile-nav-list">
+        <li class="mobile-nav-item">
+          <a href="#home" class="mobile-nav-link">
+            <i class="bx bx-home-alt"></i>Home
+          </a>
+        </li>
+        <li class="mobile-nav-item">
+          <a href="#education" class="mobile-nav-link">
+            <i class="bx bx-book-open"></i>Education
+          </a>
+        </li>
+        <li class="mobile-nav-item">
+          <a href="#collaborations" class="mobile-nav-link">
+            <i class="bx bx-group"></i>Clubs
+          </a>
+        </li>
+        <li class="mobile-nav-item">
+          <a href="#events" class="mobile-nav-link">
+            <i class="bx bx-calendar-event"></i>Events
+          </a>
+        </li>
+        <li class="mobile-nav-item">
+          <a href="#sports" class="mobile-nav-link">
+            <i class="bx bx-run"></i>Sports
+          </a>
+        </li>
+        <li class="mobile-nav-item">
+          <a href="#work" class="mobile-nav-link">
+            <i class="bx bx-briefcase"></i>Work
+          </a>
+        </li>
+        <li class="mobile-nav-item">
+          <a href="#contact" class="mobile-nav-link">
+            <i class="bx bx-envelope"></i>Contact
+          </a>
+        </li>
+      </ul>
+
+      <a href="#contact" class="mobile-contact-btn"> Let's Talk </a>
+
+      <div class="mobile-social">
+        <a
+          href="https://github.com/Sl-master123"
+          target="_blank"
+          aria-label="GitHub"
+        >
+          <i class="bx bxl-github"></i>
+        </a>
+        <a
+          href="https://www.linkedin.com/in/vikum-kalhara-b5bb30283"
+          target="_blank"
+          aria-label="LinkedIn"
+        >
+          <i class="bx bxl-linkedin"></i>
+        </a>
+        <a
+          href="https://www.instagram.com/vikum_kalhara"
+          target="_blank"
+          aria-label="Instagram"
+        >
+          <i class="bx bxl-instagram"></i>
+        </a>
+        <a href="https://x.com/VikumDev" target="_blank" aria-label="Twitter">
+          <i class="bx bxl-twitter"></i>
+        </a>
+      </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar glass" role="navigation" aria-label="Main navigation">
+      <div class="nav-logo">
+        <img
+          src="../pic/vkc.png"
+          alt="Vikum Kalhara - Full Stack Developer Logo"
+          class="logo-img"
+          width="40"
+          height="40"
+        />
+        <a href="#home" class="logo-text" aria-label="Vikum Kalhara Home"
+          >VK<span class="cyan">.</span></a
+        >
+      </div>
+      <ul class="nav-links" role="menubar">
+        <li role="none">
+          <a href="#home" role="menuitem" aria-label="Go to Home section"
+            >Home</a
+          >
+        </li>
+        <li role="none">
+          <a
+            href="#education"
+            role="menuitem"
+            aria-label="View Education background"
+            >Education</a
+          >
+        </li>
+        <li role="none">
+          <a
+            href="#collaborations"
+            role="menuitem"
+            aria-label="View Clubs and Collaborations"
+            >Clubs</a
+          >
+        </li>
+        <li role="none">
+          <a href="#events" role="menuitem" aria-label="View Featured Events"
+            >Events</a
+          >
+        </li>
+        <li role="none">
+          <a
+            href="#sports"
+            role="menuitem"
+            aria-label="View Sports and Athletics"
+            >Sports</a
+          >
+        </li>
+        <li role="none">
+          <a href="#work" role="menuitem" aria-label="View Portfolio and Work"
+            >Work</a
+          >
+        </li>
+        <li role="none">
+          <a href="#contact" role="menuitem" aria-label="Contact Vikum Kalhara"
+            >Contact</a
+          >
+        </li>
+      </ul>
+      <a
+        href="#contact"
+        class="btn-talk"
+        aria-label="Contact button - Let's talk"
+        >Let's Talk</a
+      >
+      <button
+        class="hamburger"
+        aria-label="Toggle mobile menu"
+        aria-expanded="false"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <h3
+          class="fade-in-up animate__animated animate__fadeInDown"
+          style="animation-delay: 0.2s"
+        >
+          VIKUM KALHARA
+        </h3>
+        <h1
+          class="fade-in-up animate__animated animate__fadeInLeft"
+          style="animation-delay: 0.4s"
+        >
+          <span class="silver-text">Creating</span><br />
+          <span class="cosmic-text">Digital Experiences</span>
+        </h1>
+        <p
+          class="fade-in-up animate__animated animate__fadeIn"
+          style="animation-delay: 0.6s"
+        >
+          BICT (Hons) Undergraduate & Creative Technologist.<br />
+          Full Stack Developer | UI/UX Designer | Graphic Artist
+        </p>
+        <div
+          class="hero-btns fade-in-up animate__animated animate__fadeInUp"
+          style="animation-delay: 0.8s"
+        >
+          <a href="#work" class="btn-primary"
+            >View My Work
+            <div class="btn-glow"></div
+          ></a>
+          <a href="#contact" class="btn-secondary">Get in Touch</a>
+        </div>
+      </div>
+      <div
+        class="hero-visual fade-in"
+        style="animation-delay: 0.5s"
+        data-aos="fade-left"
+        data-aos-duration="1000"
+        data-aos-delay="200"
+      >
+        <div class="glowing-orb"></div>
+        <!-- 3D Carousel Container -->
+        <div class="carousel-3d-container" id="carousel3d">
+          <div class="carousel-3d-wrapper">
+            <!-- Images will be loaded dynamically from hero-images.json -->
+          </div>
+          <!-- Navigation Controls -->
+          <div class="carousel-controls">
+            <button class="carousel-btn prev-btn" id="prevBtn">
+              <i class="bx bx-chevron-left"></i>
+            </button>
+            <button class="carousel-btn next-btn" id="nextBtn">
+              <i class="bx bx-chevron-right"></i>
+            </button>
+          </div>
+          <!-- Indicators -->
+          <div class="carousel-indicators" id="carouselIndicators"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section education-section">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <h2 class="section-title">My <span class="grey">Education</span></h2>
+          <p>
+            Building a strong foundation in technology and continuous learning.
+          </p>
+        </div>
+
+        <div class="education-grid">
+          <!-- School 1 -->
+          <div
+            class="edu-card glass-card fade-on-scroll"
+            data-aos="zoom-in"
+            data-aos-delay="100"
+          >
+            <div class="edu-logo">
+              <img
+                src="../pic/school (1).png"
+                alt="Jayanthi Central College"
+                loading="lazy"
+              />
+            </div>
+            <div class="edu-content">
+              <h3>Jayanthi Central College</h3>
+              <p class="edu-achievement">Grade 5 Scholarship Exam</p>
+              <p class="edu-description">
+                Successfully passed the Grade 5 Scholarship examination,
+                demonstrating strong academic foundation.
+              </p>
+            </div>
+          </div>
+
+          <!-- School 2 -->
+          <div
+            class="edu-card glass-card fade-on-scroll"
+            data-aos="zoom-in"
+            data-aos-delay="200"
+          >
+            <div class="edu-logo">
+              <img
+                src="../pic/school (2).png"
+                alt="Mahasen National School"
+                loading="lazy"
+              />
+            </div>
+            <div class="edu-content">
+              <h3>Mahasen National School</h3>
+              <p class="edu-achievement">A/L & O/L Examinations</p>
+              <p class="edu-description">
+                G.C.E. Advanced Level (2021) and Ordinary Level (2019) - Strong
+                STEM foundation.
+              </p>
+            </div>
+          </div>
+
+          <!-- School 3 -->
+          <div
+            class="edu-card glass-card fade-on-scroll"
+            data-aos="zoom-in"
+            data-aos-delay="300"
+          >
+            <div class="edu-logo">
+              <img
+                src="../pic/school (4).png"
+                alt="British Way English Academy"
+              />
+            </div>
+            <div class="edu-content">
+              <h3>British Way English Academy</h3>
+              <p class="edu-achievement">English Diploma Program</p>
+              <p class="edu-description">
+                Completed professional English Diploma program for advanced
+                communication skills.
+              </p>
+            </div>
+          </div>
+
+          <!-- Language School -->
+          <div
+            class="edu-card glass-card fade-on-scroll"
+            data-aos="zoom-in"
+            data-aos-delay="400"
+          >
+            <div class="edu-logo">
+              <img
+                src="../pic/school (3).png"
+                alt="Kizuna Japanese Language School"
+              />
+            </div>
+            <div class="edu-content">
+              <h3>Kizuna Japanese Language</h3>
+              <p class="edu-achievement">NAT-TEST Certification</p>
+              <p class="edu-description">
+                Successfully passed Japanese language proficiency exam,
+                expanding multilingual skills.
+              </p>
+            </div>
+          </div>
+
+          <!-- University -->
+          <div
+            class="edu-card glass-card featured fade-on-scroll"
+            data-aos="zoom-in"
+            data-aos-delay="500"
+          >
+            <div class="edu-logo">
+              <img
+                src="../pic/University.png"
+                alt="Rajarata University of Sri Lanka"
+              />
+            </div>
+            <div class="edu-content">
+              <h3>Rajarata University</h3>
+              <p class="edu-achievement">BICT (Hons) - Current</p>
+              <p class="edu-description">
+                Bachelor of Information and Communication Technology Honours
+                degree. Faculty of Technology.
+              </p>
+              <span class="badge-highlight">Active Student</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About/Skills Section -->
+    <section id="about" class="section about-section">
+      <div class="container split-layout">
+        <div class="about-visual fade-on-scroll" data-aos="fade-right">
+          <div class="profile-frame">
+            <img
+              src="https://lh3.googleusercontent.com/d/1diFBoqYQ644hSHanqea3XqjWxtO70xVQ"
+              alt="Vikum Kalhara"
+              class="profile-img"
+            />
+          </div>
+        </div>
+        <div class="about-text fade-on-scroll" data-aos="fade-left">
+          <h2 class="section-title">About <span class="grey">Me</span></h2>
+          <p>
+            I'm an undergraduate at the
+            <strong
+              >Faculty of Technology, Rajarata University of Sri Lanka</strong
+            >, pursuing a BICT (Hons) degree. I stand at the intersection of
+            technology and creativity, contributing to software development,
+            event organizing, and digital innovation.
+          </p>
+          <p>
+            My expertise spans multiple domains: from designing the
+            <strong>SLUG 2025 Medals</strong> to organizing the
+            <strong>EXTRU Exhibition</strong>, building large-scale applications
+            like <strong>FarmMart</strong>, creating IoT automation systems, to
+            crafting premium digital experiences.
+          </p>
+
+          <div class="skills-section">
+            <h3>Technical Skills</h3>
+            <div class="skills-grid">
+              <div class="skill-item">
+                <i class="bx bxl-flutter"></i>
+                <span>Flutter</span>
+              </div>
+              <div class="skill-item">
+                <i class="bx bxl-javascript"></i>
+                <span>JavaScript</span>
+              </div>
+              <div class="skill-item">
+                <i class="bx bxl-php"></i>
+                <span>PHP</span>
+              </div>
+              <div class="skill-item">
+                <i class="bx bxs-paint"></i>
+                <span>UI/UX Design</span>
+              </div>
+              <div class="skill-item">
+                <i class="bx bxl-figma"></i>
+                <span>Figma</span>
+              </div>
+              <div class="skill-item">
+                <i class="bx bxl-github"></i>
+                <span>Git/GitHub</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-cards">
+            <div class="glass-card spotlight-card">
+              <h3>Current Roles</h3>
+              <ul class="list-items">
+                <li>
+                  <span>MS Club Design Team Leader</span>
+                  <span class="cyan">2025 - Present</span>
+                </li>
+                <li>
+                  <span>EXTRU Exhibition Organizer</span>
+                  <span class="cyan">2024 - 2026</span>
+                </li>
+                <li>
+                  <span>FOT Media Unit Member</span>
+                  <span class="cyan">2023 - Present</span>
+                </li>
+                <li>
+                  <span>Freelance Designer</span>
+                  <span class="cyan">Fiverr</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Collaborations Section -->
+    <section id="collaborations" class="section collaborations-section">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <h2 class="section-title">
+            Collaborations & <span class="grey">Affiliations</span>
+          </h2>
+          <p>
+            Active member and contributor across university clubs and tech
+            communities.
+          </p>
+        </div>
+
+        <div class="collab-grid">
+          <!-- MS Club -->
+          <div
+            class="collab-card glass-card fade-on-scroll"
+            data-aos="flip-left"
+            data-aos-delay="100"
+          >
+            <div class="collab-banner ms-banner">
+              <div class="collab-logo">
+                <img
+                  src="https://lh3.googleusercontent.com/d/1AjrFLSDFr_y8_Y8n-4Gg06o4avGbAwte"
+                  alt="Microsoft Club Logo"
+                  onerror="this.src='../pic/LEARNING CLUB (2048 x 1024 px)1.png'"
+                />
+              </div>
+            </div>
+            <div class="collab-content">
+              <h3>Microsoft Club</h3>
+              <p class="collab-role">Design Team Leader</p>
+              <p class="collab-desc">
+                Leading the creative vision and design strategy for MS Club at
+                Rajarata University. Responsible for branding, event materials,
+                and visual communications.
+              </p>
+              <div class="collab-tags">
+                <span class="tag">Leadership</span>
+                <span class="tag">Graphic Design</span>
+                <span class="tag">Branding</span>
+              </div>
+              <div class="collab-badge active">Active Role</div>
+            </div>
+          </div>
+
+          <!-- IEEE -->
+          <div
+            class="collab-card glass-card fade-on-scroll"
+            data-aos="flip-left"
+            data-aos-delay="200"
+          >
+            <div class="collab-banner ieee-banner">
+              <div class="collab-logo">
+                <img
+                  src="https://lh3.googleusercontent.com/d/1wQY_cKCKAUJ1XtcgGsn4l-ytSKrkZc4l"
+                  alt="IEEE Rajarata Branch Logo"
+                  onerror="this.src='../pic/vkc.png'"
+                />
+              </div>
+            </div>
+            <div class="collab-content">
+              <h3>IEEE Rajarata Branch</h3>
+              <p class="collab-role">Member</p>
+              <p class="collab-desc">
+                Contributing to the world's largest technical professional
+                organization. Engaging in workshops, seminars, and technical
+                projects.
+              </p>
+              <div class="collab-tags">
+                <span class="tag">Networking</span>
+                <span class="tag">Technology</span>
+                <span class="tag">Innovation</span>
+              </div>
+              <div class="collab-badge member">Member</div>
+            </div>
+          </div>
+
+          <!-- FOT Media Graphics -->
+          <div
+            class="collab-card glass-card fade-on-scroll"
+            data-aos="flip-left"
+            data-aos-delay="300"
+          >
+            <div class="collab-banner fot-banner">
+              <div class="collab-logo">
+                <img
+                  src="https://lh3.googleusercontent.com/d/16C0Pq7Ogka1zcyuYoxji7hqw35TCrqIi"
+                  alt="FOT Media Logo"
+                  onerror="this.src='../pic/University.png'"
+                />
+              </div>
+            </div>
+            <div class="collab-content">
+              <h3>FOT Media Unit</h3>
+              <p class="collab-role">Graphic Design Department</p>
+              <p class="collab-desc">
+                Creating visual content for faculty events, announcements, and
+                campaigns. Part of the official media team for the Faculty of
+                Technology.
+              </p>
+              <div class="collab-tags">
+                <span class="tag">Visual Design</span>
+                <span class="tag">Media Production</span>
+                <span class="tag">Events</span>
+              </div>
+              <div class="collab-badge active">Active Role</div>
+            </div>
+          </div>
+
+          <!-- FOT Media Photography -->
+          <div
+            class="collab-card glass-card fade-on-scroll"
+            data-aos="flip-left"
+            data-aos-delay="400"
+          >
+            <div class="collab-banner fot-photo-banner">
+              <div class="collab-logo">
+                <img
+                  src="https://lh3.googleusercontent.com/d/16C0Pq7Ogka1zcyuYoxji7hqw35TCrqIi"
+                  alt="FOT Media Logo"
+                  onerror="this.src='../pic/University.png'"
+                />
+              </div>
+            </div>
+            <div class="collab-content">
+              <h3>FOT Media Unit</h3>
+              <p class="collab-role">Photography Department</p>
+              <p class="collab-desc">
+                Capturing moments and documenting faculty activities through
+                professional photography. Building visual stories for university
+                events and programs.
+              </p>
+              <div class="collab-tags">
+                <span class="tag">Photography</span>
+                <span class="tag">Documentation</span>
+                <span class="tag">Storytelling</span>
+              </div>
+              <div class="collab-badge active">Active Role</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Stats Section -->
+        <div class="collab-stats" data-aos="fade-up" data-aos-delay="500">
+          <div class="stat-item">
+            <div class="stat-number">4+</div>
+            <div class="stat-label">Active Roles</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">3+</div>
+            <div class="stat-label">Organizations</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">2023</div>
+            <div class="stat-label">Since</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section experience-section">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <h2 class="section-title">
+            Professional <span class="grey">Experience</span>
+          </h2>
+          <p>
+            Hands-on experience across design, development, and hospitality
+            sectors.
+          </p>
+        </div>
+
+        <!-- Experience 1: Graphic Design -->
+        <div
+          class="experience-block fade-on-scroll"
+          data-aos="fade-up"
+          data-aos-delay="200"
+        >
+          <div class="exp-header">
+            <h3><i class="bx bxs-palette"></i> Freelance Graphic Designer</h3>
+            <span class="exp-duration">Fiverr | Ongoing</span>
+          </div>
+          <p class="exp-description">
+            Working as a freelance graphic designer on Fiverr, delivering
+            creative solutions across branding, flyer design, poster creation,
+            and digital media. Expertise in creating professional designs that
+            meet client specifications and exceed expectations.
+          </p>
+          <div class="exp-gallery" id="freelance-gallery">
+            <!-- Images will be loaded dynamically from portfolio.json -->
+            <img
+              src="../pic/f1.png"
+              alt="Graphic design portfolio 1"
+              class="gallery-item"
+            />
+            <img
+              src="../pic/f2.png"
+              alt="Graphic design portfolio 2"
+              class="gallery-item"
+            />
+            <img
+              src="../pic/f3.jpeg"
+              alt="Graphic design portfolio 3"
+              class="gallery-item"
+            />
+          </div>
+        </div>
+
+        <!-- Experience 2: Barista -->
+        <div
+          class="experience-block fade-on-scroll"
+          data-aos="fade-up"
+          data-aos-delay="400"
+        >
+          <div class="exp-header">
+            <h3><i class="bx bxs-coffee"></i> Barista & Crew Member</h3>
+            <span class="exp-duration"
+              >U and I Coffee Shop, The FAB | Full-Time</span
+            >
+          </div>
+          <p class="exp-description">
+            During my tenure at U and I Coffee Shop (The FAB, Colombo 03), I
+            mastered coffee making, beverage crafting, and latte art. Skilled in
+            customer service, teamwork, time management, and maintaining high
+            standards of cleanliness and food safety protocols.
+          </p>
+          <div class="exp-gallery" id="barista-gallery">
+            <!-- Images will be loaded dynamically from portfolio.json -->
+            <img
+              src="../pic/c1 (1).jpg"
+              alt="Coffee making experience 1"
+              class="gallery-item"
+            />
+            <img
+              src="../pic/c1 (3).jpg"
+              alt="Coffee making experience 2"
+              class="gallery-item"
+            />
+            <img
+              src="../pic/c1 (2).jpg"
+              alt="Coffee making experience 3"
+              class="gallery-item"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Events Section -->
+    <section id="events" class="section events-section">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <h2 class="section-title">
+            Featured <span class="grey">Events</span>
+          </h2>
+          <p>
+            Major events and activities that showcase my involvement in
+            university life.
+          </p>
+        </div>
+
+        <div class="events-container" id="eventsContainer">
+          <!-- Events will be loaded dynamically from events.json -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Sports & Athletics Section -->
+    <section id="sports" class="section sports-section">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <h2 class="section-title">
+            Sports & <span class="grey">Athletics</span>
+          </h2>
+          <p>
+            Competitive athlete participating in multiple sports disciplines and
+            university championships.
+          </p>
+        </div>
+
+        <div class="sports-container" id="sportsContainer">
+          <!-- Sports will be loaded dynamically from sports.json -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Work Section (Bento Grid) -->
+    <section id="work" class="section work-section">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <h2 class="section-title">
+            Featured <span class="grey">Works</span>
+          </h2>
+          <p>A selection of projects that showcase my skills and creativity.</p>
+        </div>
+
+        <div class="bento-grid">
+          <!-- Project 1: FarmMart (Large) -->
+          <div
+            class="glass-card spotlight-card project-card large fade-on-scroll"
+            data-aos="fade-up"
+            data-aos-delay="100"
+            style="
+              background-image: linear-gradient(
+                  to bottom,
+                  rgba(0, 0, 0, 0.3),
+                  rgba(0, 0, 0, 0.8)
+                ),
+                url('../pic/f1.png');
+              background-size: cover;
+              background-position: center;
+            "
+          >
+            <div class="card-content">
+              <span class="badge green">Flutter App</span>
+              <h3>FarmMart</h3>
+              <p>
+                A comprehensive marketplace for farmers with real-time stock
+                management, user roles, and optimized search functionality.
+              </p>
+              <div class="card-links">
+                <a
+                  href="https://github.com/Sl-master123"
+                  target="_blank"
+                  title="GitHub"
+                  ><i class="bx bxl-github"></i
+                ></a>
+                <a
+                  href="https://vikumkalhara.shop/"
+                  target="_blank"
+                  title="Live Demo"
+                  ><i class="bx bx-link-external"></i
+                ></a>
+              </div>
+            </div>
+            <div class="card-glow green-glow"></div>
+          </div>
+
+          <!-- Project 2: MS Club (Small) -->
+          <div
+            class="glass-card spotlight-card project-card fade-on-scroll"
+            data-aos="fade-up"
+            data-aos-delay="200"
+            style="
+              background-image: linear-gradient(
+                  to bottom,
+                  rgba(0, 0, 0, 0.3),
+                  rgba(0, 0, 0, 0.8)
+                ),
+                url('../pic/LEARNING CLUB (2048 x 1024 px)1.png');
+              background-size: cover;
+              background-position: center;
+            "
+          >
+            <div class="card-content">
+              <span class="badge blue">Leadership</span>
+              <h3>MS Club Design</h3>
+              <p>
+                Leading the design initiatives for the Microsoft Learning Club
+                at Rajarata University.
+              </p>
+            </div>
+            <div class="card-glow blue-glow"></div>
+          </div>
+
+          <!-- Project 3: Yaathra (Small) -->
+          <div
+            class="glass-card spotlight-card project-card fade-on-scroll"
+            data-aos="fade-up"
+            data-aos-delay="300"
+            style="
+              background-image: linear-gradient(
+                  to bottom,
+                  rgba(0, 0, 0, 0.3),
+                  rgba(0, 0, 0, 0.8)
+                ),
+                url('../pic/Yaathra Final.png');
+              background-size: cover;
+              background-position: center;
+            "
+          >
+            <div class="card-content">
+              <span class="badge orange">Graphic Design</span>
+              <h3>Yaathra Flyer</h3>
+              <p>
+                Main event flyer design for the Yaathra function at Rajarata
+                University.
+              </p>
+            </div>
+            <div class="card-glow orange-glow"></div>
+          </div>
+
+          <!-- Project 4: SLUG Medals (Small) -->
+          <div
+            class="glass-card spotlight-card project-card fade-on-scroll"
+            data-aos="fade-up"
+            data-aos-delay="100"
+            style="
+              background-image: linear-gradient(
+                  to bottom,
+                  rgba(0, 0, 0, 0.3),
+                  rgba(0, 0, 0, 0.8)
+                ),
+                url('../pic/c1 (1).jpg');
+              background-size: cover;
+              background-position: center;
+            "
+          >
+            <div class="card-content">
+              <span class="badge orange">Product Design</span>
+              <h3>SLUG 2025 Medals</h3>
+              <p>
+                Official Gold, Silver, and Bronze medal designs for the Sri
+                Lanka University Games.
+              </p>
+            </div>
+            <div class="card-glow orange-glow"></div>
+          </div>
+
+          <!-- Project 5: IoT System (Small) -->
+          <div
+            class="glass-card spotlight-card project-card fade-on-scroll"
+            data-aos="fade-up"
+            data-aos-delay="200"
+          >
+            <div class="card-content">
+              <span class="badge blue">IoT System</span>
+              <h3>Voice Automation</h3>
+              <p>
+                Voice-controlled smart home system using Arduino and Bluetooth
+                connectivity.
+              </p>
+            </div>
+            <div class="card-glow blue-glow"></div>
+          </div>
+
+          <!-- Project 6: Tuition System (Large) -->
+          <div
+            class="glass-card spotlight-card project-card large fade-on-scroll"
+            data-aos="fade-up"
+            data-aos-delay="300"
+            style="
+              background-image: linear-gradient(
+                  to bottom,
+                  rgba(0, 0, 0, 0.3),
+                  rgba(0, 0, 0, 0.8)
+                ),
+                url('../pic/c1 (2).jpg');
+              background-size: cover;
+              background-position: center;
+            "
+          >
+            <div class="card-content">
+              <span class="badge pink">Web App</span>
+              <h3>Tuition Management System</h3>
+              <p>
+                PHP & MySQL based class registration and management portal with
+                real-time analytics.
+              </p>
+              <div class="card-links">
+                <a
+                  href="https://github.com/Sl-master123"
+                  target="_blank"
+                  title="GitHub"
+                  ><i class="bx bxl-github"></i
+                ></a>
+                <a
+                  href="https://vikumkalhara.shop/"
+                  target="_blank"
+                  title="Live Demo"
+                  ><i class="bx bx-link-external"></i
+                ></a>
+              </div>
+            </div>
+            <div class="card-glow pink-glow"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div
+          class="glass-card contact-box fade-on-scroll"
+          data-aos="zoom-in"
+          data-aos-duration="1000"
+        >
+          <h2>
+            Let's Create Something
+            <span class="cosmic-text">Extraordinary.</span>
+          </h2>
+          <p class="contact-subtitle">
+            I'm always interested in hearing about new projects and
+            opportunities.
+          </p>
+
+          <div class="contact-details">
+            <div class="item">
+              <i class="bx bxs-envelope"></i>
+              <p>Vikumkalhara16@gmail.com</p>
+            </div>
+            <div class="item">
+              <i class="bx bxs-phone"></i>
+              <p>+94 77 189 9076</p>
+            </div>
+            <div class="item">
+              <i class="bx bxs-globe"></i>
+              <p>vikumkalhara.shop</p>
+            </div>
+          </div>
+
+          <div class="social-row">
+            <a
+              href="https://github.com/Sl-master123"
+              target="_blank"
+              title="GitHub"
+              aria-label="GitHub"
+            >
+              <i class="bx bxl-github"></i>
+            </a>
+            <a
+              href="https://www.linkedin.com/in/vikum-kalhara-b5bb30283?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+              target="_blank"
+              title="LinkedIn"
+              aria-label="LinkedIn"
+            >
+              <i class="bx bxl-linkedin"></i>
+            </a>
+            <a
+              href="https://www.facebook.com/share/1DNMBqMoML/"
+              target="_blank"
+              title="Facebook"
+              aria-label="Facebook"
+            >
+              <i class="bx bxl-facebook"></i>
+            </a>
+            <a
+              href="https://www.instagram.com/vikum_kalhara?igsh=MWduOGtuN2Q4bW1mOQ=="
+              target="_blank"
+              title="Instagram"
+              aria-label="Instagram"
+            >
+              <i class="bx bxl-instagram"></i>
+            </a>
+            <a
+              href="https://x.com/VikumDev?t=yaK1mtf6VtHLfvykqJRudA&s=08"
+              target="_blank"
+              title="Twitter/X"
+              aria-label="Twitter"
+            >
+              <i class="bx bxl-twitter"></i>
+            </a>
+            <a
+              href="https://www.tiktok.com/@vikum_kalhara1?_r=1&_t=ZS-91b0yIIYWud"
+              target="_blank"
+              title="TikTok"
+              aria-label="TikTok"
+            >
+              <i class="bx bxl-tiktok"></i>
+            </a>
+            <a
+              href="https://www.fiverr.com/vikumkalhara1"
+              target="_blank"
+              title="Fiverr"
+              aria-label="Fiverr"
+            >
+              <i class="bx bxs-briefcase"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer role="contentinfo">
+      <p>
+        © 2025
+        <span itemscope itemtype="https://schema.org/Person">
+          <span itemprop="name">Vikum Kalhara Chandrathilaka</span>
+        </span>
+      </p>
+      <p
+        class="footer-links"
+        style="margin-top: 10px; font-size: 0.85rem; opacity: 0.7"
+      >
+        <a
+          href="/sitemap.xml"
+          style="color: var(--accent-cyan); text-decoration: none"
+          >Sitemap</a
+        >
+        |
+        <a
+          href="/robots.txt"
+          style="color: var(--accent-cyan); text-decoration: none"
+          >Robots</a
+        >
+        |
+        <a href="#home" style="color: var(--accent-cyan); text-decoration: none"
+          >Back to Top</a
+        >
+      </p>
+    </footer>
+
+    <!-- Floating Action Buttons -->
+    <div class="floating-buttons">
+      <!-- Chatbot Button -->
+      <button class="chat-bot-btn" id="chatBotBtn" title="Chat with me">
+        <i class="bx bx-message-rounded-dots"></i>
+      </button>
+    </div>
+
+    <!-- JavaScript Libraries -->
+    <!-- Particles.js -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+
+    <!-- AOS Animation -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- JSON Data Loader (Load before main script) -->
+    <script src="js/json-loader.js"></script>
+
+    <!-- Custom Scripts -->
+    <script src="js/script.js"></script>
+  </body>
+</html>

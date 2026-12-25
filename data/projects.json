@@ -1,0 +1,70 @@
+{
+  "projects": [
+    {
+      "id": 1,
+      "title": "FarmMart",
+      "category": "Flutter App",
+      "badge": "green",
+      "description": "A comprehensive marketplace for farmers with real-time stock management, user roles, and optimized search functionality.",
+      "image": "https://lh3.googleusercontent.com/d/1eV0mkoMMhdcNPdogZzLSh6ns0d8SUSZO",
+      "size": "large",
+      "github": "https://github.com/Sl-master123",
+      "demo": "https://vikumkalhara.shop/"
+    },
+    {
+      "id": 2,
+      "title": "MS Club Design",
+      "category": "Leadership",
+      "badge": "blue",
+      "description": "Leading the design initiatives for the Microsoft Learning Club at Rajarata University.",
+      "image": "../pic/LEARNING CLUB (2048 x 1024 px)1.png",
+      "size": "small",
+      "github": null,
+      "demo": null
+    },
+    {
+      "id": 3,
+      "title": "Yaathra Flyer",
+      "category": "Graphic Design",
+      "badge": "orange",
+      "description": "Main event flyer design for the Yaathra function at Rajarata University.",
+      "image": "../pic/Yaathra Final.png",
+      "size": "small",
+      "github": null,
+      "demo": null
+    },
+    {
+      "id": 4,
+      "title": "SLUG 2025 Medals",
+      "category": "Product Design",
+      "badge": "orange",
+      "description": "Official Gold, Silver, and Bronze medal designs for the Sri Lanka University Games.",
+      "image": "https://lh3.googleusercontent.com/d/19-QWrgN2G03-VcK-8fuGISJI7RhGl6v6",
+      "size": "small",
+      "github": null,
+      "demo": null
+    },
+    {
+      "id": 5,
+      "title": "Voice Home Automation",
+      "category": "IoT System",
+      "badge": "blue",
+      "description": "Voice-controlled smart home system using Arduino and Bluetooth connectivity.",
+      "image": "https://lh3.googleusercontent.com/d/15GWmBXydq2su7NcAvp5raio18t6_60Tg",
+      "size": "small",
+      "github": null,
+      "demo": null
+    },
+    {
+      "id": 6,
+      "title": "Tuition Management System",
+      "category": "Web App",
+      "badge": "pink",
+      "description": "PHP & MySQL based class registration and management portal with real-time analytics.",
+      "image": "https://lh3.googleusercontent.com/d/1XsSqgbb1bIe4FrLWiU9e9EUb9YtjY3Te",
+      "size": "large",
+      "github": "https://github.com/Sl-master123",
+      "demo": "https://vikumkalhara.shop/"
+    }
+  ]
+}

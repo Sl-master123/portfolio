@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  
+  <!-- Single Page Application - Only Homepage -->
+  <!-- Note: This is a SPA with anchor links (#education, #about, etc.) -->
+  <!-- All content is on a single page, not separate URLs -->
+  
+  <url>
+    <loc>https://vikumkalhara.shop/</loc>
+    <lastmod>2025-11-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    
+    <!-- Primary Image -->
+    <image:image>
+      <image:loc>https://vikumkalhara.shop/pic/vkc.png</image:loc>
+      <image:title>Vikum Kalhara - Full Stack Developer Portfolio</image:title>
+      <image:caption>Professional portfolio of Vikum Kalhara Chandrathilaka</image:caption>
+    </image:image>
+    
+    <!-- Additional Portfolio Images -->
+    <image:image>
+      <image:loc>https://vikumkalhara.shop/pic/f1.png</image:loc>
+      <image:title>FarmMart Flutter Application</image:title>
+    </image:image>
+    
+    <image:image>
+      <image:loc>https://vikumkalhara.shop/pic/f2.png</image:loc>
+      <image:title>Graphic Design Portfolio</image:title>
+    </image:image>
+    
+    <image:image>
+      <image:loc>https://vikumkalhara.shop/pic/school (1).png</image:loc>
+      <image:title>Jayanthi Central College</image:title>
+    </image:image>
+    
+    <image:image>
+      <image:loc>https://vikumkalhara.shop/pic/school (2).png</image:loc>
+      <image:title>Mahasen National School</image:title>
+    </image:image>
+  </url>
+
+</urlset>

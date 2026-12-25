@@ -1,0 +1,106 @@
+{
+  "sports": [
+    {
+      "id": 1,
+      "title": "Table Tennis",
+      "category": "Racket Sports",
+      "description": "Competitive table tennis player representing the university in inter-faculty and inter-university tournaments. Developing quick reflexes, strategic thinking, and precision.",
+      "level": "Competitive",
+      "images": [
+        {
+          "id": 1,
+          "url": "https://lh3.googleusercontent.com/d/1a9CS-W-5tULQAYRavmHSE1VRJcaPaZF0",
+          "alt": "Table Tennis - Practice",
+          "title": "Table Tennis Training"
+        },
+        {
+          "id": 2,
+          "url": "https://lh3.googleusercontent.com/d/1CYyQ4PRvBTt80WJYhEISKr32t6xlWDMP",
+          "alt": "Table Tennis - Competition",
+          "title": "Tournament Action"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Road Racing",
+      "category": "Athletics",
+      "description": "Passionate long-distance runner participating in university road races and athletic meets. Building endurance, mental toughness, and competitive spirit.",
+      "level": "Active Participant",
+      "images": [
+        {
+          "id": 1,
+          "url": "https://lh3.googleusercontent.com/d/1NmEU4w4LIkkLvocJN9qi1vfsZrwdFdDk",
+          "alt": "Road Race - Competition",
+          "title": "Road Race Event"
+        },
+        {
+          "id": 2,
+          "url": "https://lh3.googleusercontent.com/d/1wBqG6KouIud_he68-9IC-W92eWq1klli",
+          "alt": "Road Race - Running",
+          "title": "In Action"
+        },
+        {
+          "id": 3,
+          "url": "https://lh3.googleusercontent.com/d/10-GFyRaKgwvyxxc2l2uBeVE-1ahPBauO",
+          "alt": "Road Race - Training",
+          "title": "Training Session"
+        },
+        {
+          "id": 4,
+          "url": "https://lh3.googleusercontent.com/d/1qHgcO010a4VGbw5sYFYC3N4ixS0XCnBZ",
+          "alt": "Road Race - Achievement",
+          "title": "Race Moments"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Swimming",
+      "category": "Aquatic Sports",
+      "description": "Competitive swimmer training in multiple strokes and distances. Participating in university swimming championships and developing aquatic skills.",
+      "level": "Competitive",
+      "images": [
+        {
+          "id": 1,
+          "url": "https://lh3.googleusercontent.com/d/1g8_e8v51wmxkil2r0NgTudhXfgAnqLNV",
+          "alt": "Swimming - Training",
+          "title": "Swimming Practice"
+        },
+        {
+          "id": 2,
+          "url": "https://lh3.googleusercontent.com/d/1YmnJEh4WsRwlA3vl4zMrrsq6qyXA8qWp",
+          "alt": "Swimming - Competition",
+          "title": "Swimming Event"
+        },
+        {
+          "id": 3,
+          "url": "https://lh3.googleusercontent.com/d/1v1nag080-SLDmId4M0smInJTDKAwLs-b",
+          "alt": "Swimming - Achievement",
+          "title": "Pool Championship"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Javelin Throw",
+      "category": "Track & Field",
+      "description": "Track and field athlete specializing in javelin throw. Competing in university athletics meets and developing throwing technique, power, and accuracy.",
+      "level": "Competitive Athlete",
+      "images": [
+        {
+          "id": 1,
+          "url": "https://lh3.googleusercontent.com/d/1uK6qxtSqbB6kWf0Ylls3mL6TH7GeJn9A",
+          "alt": "Javelin Throw - Training",
+          "title": "Javelin Practice"
+        },
+        {
+          "id": 2,
+          "url": "https://lh3.googleusercontent.com/d/1xKxTaN51wGXmylMiFhDIhWKrkWnTyEGH",
+          "alt": "Javelin Throw - Competition",
+          "title": "Athletics Meet"
+        }
+      ]
+    }
+  ]
+}

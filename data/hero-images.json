@@ -1,0 +1,53 @@
+{
+  "heroImages": [
+    {
+      "id": 1,
+      "url": "https://lh3.googleusercontent.com/d/1GmokLHAxRb6LgXWVTESut42ybZQMUq8w",
+      "alt": "Vikum Kalhara - Main Profile",
+      "title": "Full Stack Developer"
+    },
+    {
+      "id": 2,
+      "url": "https://lh3.googleusercontent.com/d/142eJxIC34BnIPVUhlf-5RtnLquXRL40J",
+      "alt": "Vikum Kalhara - Creative Designer",
+      "title": "UI/UX Designer"
+    },
+    {
+      "id": 3,
+      "url": "https://lh3.googleusercontent.com/d/1shveFvvNQhWv3o_WBTjL1X25tzF0-__E",
+      "alt": "Vikum Kalhara - Tech Enthusiast",
+      "title": "Creative Technologist"
+    },
+    {
+      "id": 4,
+      "url": "https://lh3.googleusercontent.com/d/1Z89JvWuqhruRddnlz85LxMMYznH5PxlZ",
+      "alt": "Vikum Kalhara - Tech Enthusiast",
+      "title": "Creative Technologist"
+    },
+
+    {
+      "id": 5,
+      "url": "https://lh3.googleusercontent.com/d/12k42WzW-mmUG0W4wlyVly5hyRhPeUN9l",
+      "alt": "Vikum Kalhara - Tech Enthusiast",
+      "title": "Creative Technologist"
+    },
+    {
+      "id": 6,
+      "url": "https://lh3.googleusercontent.com/d/1qefOeqr8mnD17srTXgkYaArQEvRkXE5-",
+      "alt": "Vikum Kalhara - Tech Enthusiast",
+      "title": "Creative Technologist"
+    },
+    {
+      "id": 7,
+      "url": "https://lh3.googleusercontent.com/d/19DT-5Uzwk-fTQKpKqafsSPDvD1Pogm8U",
+      "alt": "Vikum Kalhara - Tech Enthusiast",
+      "title": "Creative Technologist"
+    },
+    {
+      "id": 8,
+      "url": "https://lh3.googleusercontent.com/d/1i5CRtkXrAr7oTvgVGQH8cIRErqiVCH4F",
+      "alt": "Vikum Kalhara - Tech Enthusiast",
+      "title": "Creative Technologist"
+    }
+  ]
+}

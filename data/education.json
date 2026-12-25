@@ -1,0 +1,45 @@
+{
+  "education": [
+    {
+      "id": 1,
+      "institution": "Jayanthi Central College",
+      "achievement": "Grade 5 Scholarship Exam",
+      "description": "Successfully passed the Grade 5 Scholarship examination, demonstrating strong academic foundation.",
+      "logo": "../pic/school (1).png",
+      "featured": false
+    },
+    {
+      "id": 2,
+      "institution": "Mahasen National School",
+      "achievement": "A/L & O/L Examinations",
+      "description": "G.C.E. Advanced Level (2021) and Ordinary Level (2019) - Strong STEM foundation.",
+      "logo": "../pic/school (2).png",
+      "featured": false
+    },
+    {
+      "id": 3,
+      "institution": "British Way English Academy",
+      "achievement": "English Diploma Program",
+      "description": "Completed professional English Diploma program for advanced communication skills.",
+      "logo": "../pic/school (4).png",
+      "featured": false
+    },
+    {
+      "id": 4,
+      "institution": "Kizuna Japanese Language",
+      "achievement": "NAT-TEST Certification",
+      "description": "Successfully passed Japanese language proficiency exam, expanding multilingual skills.",
+      "logo": "../pic/school (3).png",
+      "featured": false
+    },
+    {
+      "id": 5,
+      "institution": "Rajarata University",
+      "achievement": "BICT (Hons) - Current",
+      "description": "Bachelor of Information and Communication Technology Honours degree. Faculty of Technology.",
+      "logo": "../pic/University.png",
+      "featured": true,
+      "badge": "Active Student"
+    }
+  ]
+}

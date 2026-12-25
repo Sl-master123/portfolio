@@ -1,0 +1,94 @@
+{
+  "events": [
+    {
+      "id": 1,
+      "title": "EXTRU Exhibition 2024",
+      "organization": "Faculty of Technology",
+      "description": "Major technology exhibition showcasing student innovations, projects, and research. A premier event bringing together industry professionals and students.",
+      "date": "2024",
+      "role": "Organizer & Design Lead",
+      "images": [
+        {
+          "id": 1,
+          "url": "https://lh3.googleusercontent.com/d/1eD-ZFcwkngKVv-vTqw9mC2_D6sOx6rcE",
+          "alt": "EXTRU Exhibition - Main Event",
+          "title": "EXTRU Exhibition Opening"
+        },
+        {
+          "id": 3,
+          "url": "https://lh3.googleusercontent.com/d/1B4PZVw_ntearMdmOpF9ntcdYHcb8j60l",
+          "alt": "EXTRU Exhibition - Student Projects",
+          "title": "Student Innovation Projects"
+        },
+        {
+          "id": 4,
+          "url": "https://lh3.googleusercontent.com/d/18KgcpiQZP2Ik3kJKXYok_n9YT0ldb8Wg",
+          "alt": "EXTRU Exhibition - Event Moments",
+          "title": "Exhibition Highlights"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "IEEE Xtreme Programming Competition",
+      "organization": "IEEE Rajarata Branch",
+      "description": "24-hour global coding competition where teams compete to solve challenging algorithmic problems. Representing Rajarata University in this prestigious IEEE event.",
+      "date": "2024",
+      "role": "Participant & Team Member",
+      "images": [
+        {
+          "id": 1,
+          "url": "https://lh3.googleusercontent.com/d/1qefOeqr8mnD17srTXgkYaArQEvRkXE5-",
+          "alt": "IEEE Xtreme - Competition",
+          "title": "IEEE Xtreme Competition"
+        },
+        {
+          "id": 2,
+          "url": "https://lh3.googleusercontent.com/d/1AOi92hHrWLxQ2DzgbCn_YPsN4NpFPXm3",
+          "alt": "IEEE Xtreme - Team Collaboration",
+          "title": "Team Collaboration"
+        },
+        {
+          "id": 3,
+          "url": "https://lh3.googleusercontent.com/d/1EgRXuZH3NtA7snulTuP07_-r_Ae2zZHq",
+          "alt": "IEEE Xtreme - Event Moments",
+          "title": "Competition Highlights"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "FOT Media Coverage",
+      "organization": "Faculty of Technology Media Unit",
+      "description": "Professional media coverage and documentation of faculty events, ceremonies, and activities. Creating visual stories that capture the essence of university life.",
+      "date": "2023 - Present",
+      "role": "Photographer & Graphic Designer",
+      "images": [
+        {
+          "id": 1,
+          "url": "https://lh3.googleusercontent.com/d/1Xulcq4SDkczxuqQxEJGjPNsw0QAYz_QJ",
+          "alt": "FOT Media - Event Coverage",
+          "title": "Faculty Event Coverage"
+        },
+        {
+          "id": 2,
+          "url": "https://lh3.googleusercontent.com/d/10V9ne1_PmmWbvo1_N9wk1_SW8ZKULZX0",
+          "alt": "FOT Media - Photography",
+          "title": "Professional Photography"
+        },
+        {
+          "id": 3,
+          "url": "https://lh3.googleusercontent.com/d/1SSBmah5L8wwz59Q4ZBOdKEL0Bj_tXY10",
+          "alt": "FOT Media - Event Documentation",
+          "title": "Event Documentation"
+        },
+        {
+          "id": 4,
+          "url": "https://lh3.googleusercontent.com/d/1lRqJTYsC_H6dpoZ7N2OZAC07WwIy-eMu",
+          "alt": "FOT Media - Event Documentation",
+          "title": "Event Documentation"
+        }
+      ]
+    }
+  ]
+}
