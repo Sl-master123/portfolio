@@ -7,25 +7,25 @@
     "images": [
       {
         "id": 1,
-        "url": "https://lh3.googleusercontent.com/d/1GmokLHAxRb6LgXWVTESut42ybZQMUq8w",
+        "url": "pic/drive/1GmokLHAxRb6LgXWVTESut42ybZQMUq8w.webp",
         "alt": "Graphic design portfolio 4",
         "title": "Social Media Graphics"
       },
       {
         "id": 2,
-        "url": "../pic/f1.png",
+        "url": "pic/f1.webp",
         "alt": "Graphic design portfolio 1",
         "title": "Professional Flyer Design"
       },
       {
         "id": 3,
-        "url": "../pic/f2.png",
+        "url": "pic/f2.webp",
         "alt": "Graphic design portfolio 2",
         "title": "Brand Identity Package"
       },
       {
         "id": 4,
-        "url": "../pic/f3.jpeg",
+        "url": "pic/f3.webp",
         "alt": "Graphic design portfolio 3",
         "title": "Social Media Graphics"
       }
@@ -39,19 +39,19 @@
     "images": [
       {
         "id": 1,
-        "url": "../pic/c1 (1).jpg",
+        "url": "pic/c1-1.webp",
         "alt": "Coffee making experience 1",
         "title": "Latte Art Creation"
       },
       {
         "id": 2,
-        "url": "../pic/c1 (3).jpg",
+        "url": "pic/c1-3.webp",
         "alt": "Coffee making experience 2",
         "title": "Professional Service"
       },
       {
         "id": 3,
-        "url": "../pic/c1 (2).jpg",
+        "url": "pic/c1-2.webp",
         "alt": "Coffee making experience 3",
         "title": "Team Collaboration"
       }

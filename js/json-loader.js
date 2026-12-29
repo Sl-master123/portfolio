@@ -36,9 +36,17 @@ async function loadHeroCarousel() {
         imgElement.alt = img.alt;
         imgElement.title = img.title || img.alt;
 
+        imgElement.decoding = "async";
+        if (index === 0) {
+          imgElement.fetchPriority = "high";
+        } else {
+          imgElement.loading = "lazy";
+        }
+
         imgElement.onerror = function () {
           console.error(`❌ Failed to load hero image: ${img.url}`);
-          this.src = "../pic/vikum.png";
+          this.onerror = null;
+          this.src = "pic/vikum.webp";
         };
 
         imgElement.onload = function () {
@@ -98,6 +106,8 @@ async function loadPortfolioData() {
         imgElement.alt = img.alt;
         imgElement.title = img.title || img.alt;
         imgElement.className = "gallery-item";
+        imgElement.loading = "lazy";
+        imgElement.decoding = "async";
         imgElement.setAttribute("data-aos", "fade-up");
         imgElement.setAttribute("data-aos-delay", (index * 100).toString());
 
@@ -137,6 +147,8 @@ async function loadPortfolioData() {
         imgElement.alt = img.alt;
         imgElement.title = img.title || img.alt;
         imgElement.className = "gallery-item";
+        imgElement.loading = "lazy";
+        imgElement.decoding = "async";
         imgElement.setAttribute("data-aos", "fade-up");
         imgElement.setAttribute("data-aos-delay", (index * 100).toString());
 
@@ -192,10 +204,10 @@ async function loadProjectsData() {
         if (project.github || project.demo) {
           cardHTML += `<div class="card-links">`;
           if (project.github) {
-            cardHTML += `<a href="${project.github}" target="_blank" title="GitHub"><i class='bx bxl-github'></i></a>`;
+            cardHTML += `<a href="${project.github}" target="_blank" rel="noopener noreferrer" title="GitHub"><i class='bx bxl-github'></i></a>`;
           }
           if (project.demo) {
-            cardHTML += `<a href="${project.demo}" target="_blank" title="Live Demo"><i class='bx bx-link-external'></i></a>`;
+            cardHTML += `<a href="${project.demo}" target="_blank" rel="noopener noreferrer" title="Live Demo"><i class='bx bx-link-external'></i></a>`;
           }
           cardHTML += `</div>`;
         }
@@ -236,7 +248,7 @@ async function loadEducationData() {
 
         let cardHTML = `
           <div class="edu-logo">
-            <img src="${edu.logo}" alt="${edu.institution}" />
+            <img src="${edu.logo}" alt="${edu.institution}" loading="lazy" decoding="async" />
           </div>
           <div class="edu-content">
             <h3>${edu.institution}</h3>
@@ -302,7 +314,9 @@ async function loadEventsData() {
                 alt="${img.alt}" 
                 title="${img.title}"
                 class="event-img"
-                onerror="this.src='../pic/vkc.png'"
+                loading="lazy"
+                decoding="async"
+                onerror="this.onerror=null;this.src='pic/vkc.webp'"
               />
               <div class="event-img-overlay">
                 <span>${img.title}</span>
@@ -374,7 +388,9 @@ async function loadSportsData() {
               alt="${img.alt}" 
               title="${img.title}"
               class="sport-img"
-              onerror="this.src='../pic/vkc.png'"
+              loading="lazy"
+              decoding="async"
+              onerror="this.onerror=null;this.src='pic/vkc.webp'"
             />
             <div class="sport-img-overlay">
               <span>${img.title}</span>
@@ -401,7 +417,7 @@ async function loadSportsData() {
 async function initializeDynamicContent() {
   console.log("🚀 Loading dynamic content from JSON...");
 
-  await Promise.all([
+  await Promise.allSettled([
     loadHeroCarousel(),
     loadPortfolioData(),
     loadProjectsData(),
@@ -410,9 +426,12 @@ async function initializeDynamicContent() {
     loadSportsData(),
   ]);
 
-  // Reinitialize AOS after content is loaded
+  // Reinitialize AOS and dynamic element listeners after content is loaded
   if (typeof AOS !== "undefined") {
     AOS.refresh();
+  }
+  if (typeof window.refreshDynamicElements === "function") {
+    window.refreshDynamicElements();
   }
 
   console.log("✅ All dynamic content loaded!");

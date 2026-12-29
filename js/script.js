@@ -2,77 +2,87 @@
 // GAMING GLOW CURSOR (Simplified)
 // ===================================
 
-// Create single cursor element
+// Create single cursor element (desktop pointer-fine only)
 const gamingCursor = document.createElement("div");
 gamingCursor.className = "gaming-cursor";
-document.body.appendChild(gamingCursor);
+const isTouchOnly =
+  window.matchMedia &&
+  window.matchMedia("(hover: none), (pointer: coarse)").matches;
+if (!isTouchOnly) {
+  document.body.appendChild(gamingCursor);
 
-// Track mouse position and update cursor instantly (no delay)
-document.addEventListener("mousemove", (e) => {
-  gamingCursor.style.left = e.clientX + "px";
-  gamingCursor.style.top = e.clientY + "px";
-});
-
-// Hover effects on interactive elements
-const hoverElements = document.querySelectorAll(
-  "a, button, .btn-primary, .btn-secondary, .glass-card, .carousel-btn, .nav-links a, input, textarea"
-);
-
-hoverElements.forEach((element) => {
-  element.addEventListener("mouseenter", () => {
-    gamingCursor.classList.add("hover");
+  // Track mouse position and update cursor instantly (no delay)
+  document.addEventListener("mousemove", (e) => {
+    gamingCursor.style.left = e.clientX + "px";
+    gamingCursor.style.top = e.clientY + "px";
   });
 
-  element.addEventListener("mouseleave", () => {
-    gamingCursor.classList.remove("hover");
+  // Delegated hover effects so dynamic JSON elements also trigger hover state
+  const interactiveSelector =
+    "a, button, .btn-primary, .btn-secondary, .glass-card, .carousel-btn, .nav-links a, input, textarea";
+
+  document.addEventListener("mouseover", (e) => {
+    if (e.target.closest && e.target.closest(interactiveSelector)) {
+      gamingCursor.classList.add("hover");
+    }
   });
-});
 
-// Click effect
-document.addEventListener("mousedown", () => {
-  gamingCursor.classList.add("click");
-});
+  document.addEventListener("mouseout", (e) => {
+    if (e.target.closest && e.target.closest(interactiveSelector)) {
+      gamingCursor.classList.remove("hover");
+    }
+  });
 
-document.addEventListener("mouseup", () => {
-  gamingCursor.classList.remove("click");
-});
+  // Click effect
+  document.addEventListener("mousedown", () => {
+    gamingCursor.classList.add("click");
+  });
 
-// Text selection cursor
-document.addEventListener("selectstart", () => {
-  cursorRing.classList.add("text-select");
-});
+  document.addEventListener("mouseup", () => {
+    gamingCursor.classList.remove("click");
+  });
 
-document.addEventListener("mouseup", () => {
-  cursorRing.classList.remove("text-select");
-});
+  // Text selection cursor
+  document.addEventListener("selectstart", () => {
+    gamingCursor.classList.add("text-select");
+  });
 
-// Hide cursor when leaving window
-document.addEventListener("mouseleave", () => {
-  cursorDot.style.opacity = "0";
-  cursorRing.style.opacity = "0";
-});
+  document.addEventListener("mouseup", () => {
+    gamingCursor.classList.remove("text-select");
+  });
 
-document.addEventListener("mouseenter", () => {
-  cursorDot.style.opacity = "1";
-  cursorRing.style.opacity = "1";
-});
+  // Hide cursor when leaving window
+  document.addEventListener("mouseleave", () => {
+    gamingCursor.style.opacity = "0";
+  });
+
+  document.addEventListener("mouseenter", () => {
+    gamingCursor.style.opacity = "1";
+  });
+}
 
 console.log("🎮 Gaming Cursor Activated!");
 
 // ===================================
-// MODERN LOADING SCREEN
+// MODERN LOADING SCREEN (Fast & Non-Blocking)
 // ===================================
 
-window.addEventListener("load", () => {
+let loaderDismissed = false;
+function dismissLoader() {
+  if (loaderDismissed) return;
+  loaderDismissed = true;
   const loader = document.getElementById("loader");
-  setTimeout(() => {
-    loader.classList.add("hidden");
-    document.body.style.overflow = "auto";
-  }, 2200);
-});
+  if (loader) loader.classList.add("hidden");
+  document.body.style.overflow = "auto";
+}
 
-// Prevent scroll during loading
-document.body.style.overflow = "hidden";
+if (document.readyState === "loading") {
+  document.addEventListener("DOMContentLoaded", () => setTimeout(dismissLoader, 450));
+} else {
+  setTimeout(dismissLoader, 450);
+}
+// Safety fallback so loader can never get stuck
+setTimeout(dismissLoader, 1000);
 
 // ===================================
 // MODERN UI ENHANCEMENTS
@@ -120,12 +130,10 @@ window.addEventListener("scroll", () => {
   lastScroll = currentScroll;
 });
 
-// Parallax Effect for Hero
+// Parallax Effect for Hero (scoped strictly to hero heading so Contact heading is never displaced)
 window.addEventListener("scroll", () => {
   const scrolled = window.pageYOffset;
-  const parallaxElements = document.querySelectorAll(
-    ".hero-content h1, .cosmic-text"
-  );
+  const parallaxElements = document.querySelectorAll(".hero-content h1");
 
   parallaxElements.forEach((el) => {
     const speed = 0.5;
@@ -516,7 +524,7 @@ window.addEventListener("scroll", () => {
 
   navItems.forEach((item) => {
     item.classList.remove("active");
-    if (item.getAttribute("href").slice(1) === current) {
+    if (current && item.getAttribute("href").slice(1) === current) {
       item.classList.add("active");
     }
   });
@@ -614,8 +622,8 @@ scrollToTopBtn.id = "scrollToTop";
 scrollToTopBtn.innerHTML = '<i class="bx bx-chevron-up"></i>';
 scrollToTopBtn.style.cssText = `
     position: fixed;
-    bottom: 30px;
-    right: 30px;
+    bottom: 105px;
+    right: 35px;
     width: 50px;
     height: 50px;
     background: rgba(0, 210, 255, 0.1);
@@ -677,10 +685,15 @@ document.addEventListener("DOMContentLoaded", () => {
 
 const chatBotBtn = document.getElementById("chatBotBtn");
 
-// Tawk.to Live Chat Integration - Hide default widget, show only custom button
+// Tawk.to Live Chat Integration - Lazy-loaded so it never slows initial page load
 var Tawk_API = Tawk_API || {},
   Tawk_LoadStart = new Date();
-(function () {
+let tawkLoaded = false;
+let tawkOpenPending = false;
+
+function loadTawk() {
+  if (tawkLoaded) return;
+  tawkLoaded = true;
   var s1 = document.createElement("script"),
     s0 = document.getElementsByTagName("script")[0];
   s1.async = true;
@@ -688,31 +701,39 @@ var Tawk_API = Tawk_API || {},
   s1.charset = "UTF-8";
   s1.setAttribute("crossorigin", "*");
   s0.parentNode.insertBefore(s1, s0);
-})();
+}
+
+window.addEventListener("load", () => {
+  setTimeout(loadTawk, 2500);
+});
 
 // Hide Tawk.to default bubble widget
 Tawk_API.onLoad = function () {
   Tawk_API.hideWidget();
+  if (tawkOpenPending && Tawk_API.maximize) {
+    tawkOpenPending = false;
+    Tawk_API.maximize();
+  }
 };
 
 // Custom Chat Button to open Tawk.to widget
 if (chatBotBtn) {
   chatBotBtn.addEventListener("click", function () {
-    // Remove notification badge on first click
-    if (this.querySelector("::after")) {
-      this.style.setProperty("--show-badge", "none");
+    // Hide notification badge on first click
+    this.classList.add("badge-hidden");
+
+    // Load Tawk.to immediately if not yet loaded
+    if (!tawkLoaded) {
+      tawkOpenPending = true;
+      loadTawk();
+      return;
     }
 
     // Check if Tawk.to is loaded and maximize the chat widget
     if (typeof Tawk_API !== "undefined" && Tawk_API.maximize) {
       Tawk_API.maximize();
     } else {
-      // Fallback: Wait for Tawk to load
-      setTimeout(() => {
-        if (typeof Tawk_API !== "undefined" && Tawk_API.maximize) {
-          Tawk_API.maximize();
-        }
-      }, 1000);
+      tawkOpenPending = true;
     }
   });
 }
@@ -745,8 +766,8 @@ window.init3DCarousel = function () {
       const angle = angleStep * (index - currentIndex);
       const radians = (angle * Math.PI) / 180;
 
-      // Calculate 3D positions
-      const radius = 280; // Distance from center
+      // Calculate 3D positions (280px desktop preserves exact original look)
+      const radius = window.innerWidth <= 480 ? 120 : window.innerWidth <= 768 ? 170 : 280; // Distance from center
       const x = Math.sin(radians) * radius;
       const z = Math.cos(radians) * radius;
       const scale = 0.6 + ((z + radius) / (radius * 2)) * 0.4; // Scale based on depth
@@ -958,6 +979,36 @@ if (mobileMenuBtn && mobileFullscreenMenu) {
   });
 }
 
+// Refresh dynamic elements injected by json-loader.js
+window.refreshDynamicElements = function () {
+  document.querySelectorAll(".fade-on-scroll").forEach((element) => {
+    if (!element.dataset.scrollObserved) {
+      element.dataset.scrollObserved = "true";
+      element.style.opacity = "0";
+      element.style.transform = "translateY(50px)";
+      element.style.transition = "opacity 0.8s ease, transform 0.8s ease";
+      observer.observe(element);
+    }
+  });
+
+  document.querySelectorAll(".glass-card, .spotlight-card").forEach((card) => {
+    if (!card.dataset.spotlightBound) {
+      card.dataset.spotlightBound = "true";
+      card.addEventListener("mousemove", (e) => {
+        const rect = card.getBoundingClientRect();
+        const x = e.clientX - rect.left;
+        const y = e.clientY - rect.top;
+        card.style.setProperty("--mouse-x", `${x}px`);
+        card.style.setProperty("--mouse-y", `${y}px`);
+      });
+      card.addEventListener("mouseleave", () => {
+        card.style.setProperty("--mouse-x", "50%");
+        card.style.setProperty("--mouse-y", "50%");
+      });
+    }
+  });
+};
+
 // ===================================
 // CONSOLE WELCOME MESSAGE
 // ===================================
@@ -971,5 +1022,5 @@ console.log(
   "font-size: 14px; color: #9d00ff; font-weight: bold;"
 );
 console.log(
-  "Contact: Vikumkalhara16@gmail.com | GitHub: Sl-master123 | Domain: vikumkalhara.shop"
+  "Contact: Vikumkalhara16@gmail.com | GitHub: Sl-master123 | Domain: vikumkalhara.com.lk"
 );

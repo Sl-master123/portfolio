@@ -1,30 +1,34 @@
-# .htaccess for vikumkalhara.shop
-# SEO and Performance Optimization
+# .htaccess for vikumkalhara.com.lk
+# Dual-Domain Canonical Redirects, SEO, Compression & Caching
 
-# Enable Rewrite Engine
 <IfModule mod_rewrite.c>
     RewriteEngine On
     RewriteBase /
 
-    # Force HTTPS
-    RewriteCond %{HTTPS} off
-    RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+    # Redirect secondary/legacy domains and www to primary HTTPS domain
+    RewriteCond %{HTTP_HOST} ^(www\.)?vikumkalhara\.free\.nf$ [NC,OR]
+    RewriteCond %{HTTP_HOST} ^(www\.)?vikumkalhara\.shop$ [NC,OR]
+    RewriteCond %{HTTP_HOST} ^www\.vikumkalhara\.com\.lk$ [NC]
+    RewriteRule ^(.*)$ https://vikumkalhara.com.lk/$1 [L,R=301]
 
-    # Remove www (redirect www to non-www)
-    RewriteCond %{HTTP_HOST} ^www\.vikumkalhara\.shop [NC]
-    RewriteRule ^(.*)$ https://vikumkalhara.shop/$1 [L,R=301]
+    # Force HTTPS on primary domain (proxy/Cloudflare-safe; ignores localhost)
+    RewriteCond %{HTTP_HOST} ^vikumkalhara\.com\.lk$ [NC]
+    RewriteCond %{HTTPS} !=on
+    RewriteCond %{HTTP:X-Forwarded-Proto} !https [NC]
+    RewriteRule ^(.*)$ https://vikumkalhara.com.lk/$1 [L,R=301]
 
-    # Remove trailing slashes
+    # Remove trailing slashes on non-directories
     RewriteCond %{REQUEST_FILENAME} !-d
     RewriteCond %{REQUEST_URI} (.+)/$
     RewriteRule ^ %1 [L,R=301]
 
     # Remove .html extension
     RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME}.html -f
     RewriteRule ^([^\.]+)$ $1.html [NC,L]
 </IfModule>
 
-# Enable Compression
+# Enable GZIP/Deflate Compression
 <IfModule mod_deflate.c>
     AddOutputFilterByType DEFLATE text/html
     AddOutputFilterByType DEFLATE text/css
@@ -37,65 +41,71 @@
     AddOutputFilterByType DEFLATE application/xml
     AddOutputFilterByType DEFLATE application/xhtml+xml
     AddOutputFilterByType DEFLATE application/rss+xml
-    AddOutputFilterByType DEFLATE application/atom_xml
+    AddOutputFilterByType DEFLATE application/atom+xml
     AddOutputFilterByType DEFLATE image/svg+xml
+    AddOutputFilterByType DEFLATE image/x-icon
 </IfModule>
 
-# Browser Caching
+# Browser Caching (Expires)
 <IfModule mod_expires.c>
     ExpiresActive On
-    
-    # Images
+
+    # Images & Icons
+    ExpiresByType image/webp "access plus 1 year"
     ExpiresByType image/jpeg "access plus 1 year"
     ExpiresByType image/jpg "access plus 1 year"
     ExpiresByType image/png "access plus 1 year"
     ExpiresByType image/gif "access plus 1 year"
     ExpiresByType image/svg+xml "access plus 1 year"
-    ExpiresByType image/webp "access plus 1 year"
     ExpiresByType image/x-icon "access plus 1 year"
-    
+    ExpiresByType image/vnd.microsoft.icon "access plus 1 year"
+
     # CSS and JavaScript
     ExpiresByType text/css "access plus 1 month"
     ExpiresByType text/javascript "access plus 1 month"
     ExpiresByType application/javascript "access plus 1 month"
     ExpiresByType application/x-javascript "access plus 1 month"
-    
+
     # Fonts
     ExpiresByType font/ttf "access plus 1 year"
     ExpiresByType font/otf "access plus 1 year"
     ExpiresByType font/woff "access plus 1 year"
     ExpiresByType font/woff2 "access plus 1 year"
     ExpiresByType application/font-woff "access plus 1 year"
-    
-    # HTML
+
+    # HTML & JSON (always fresh for instant updates)
     ExpiresByType text/html "access plus 0 seconds"
-    
-    # JSON
     ExpiresByType application/json "access plus 0 seconds"
 </IfModule>
 
-# Security Headers
+# Cache-Control & Security Headers
 <IfModule mod_headers.c>
-    # X-XSS-Protection
-    Header set X-XSS-Protection "1; mode=block"
-    
-    # X-Frame-Options
-    Header always append X-Frame-Options SAMEORIGIN
-    
-    # X-Content-Type-Options
+    # Long-term caching for immutable assets
+    <FilesMatch "\.(webp|png|jpg|jpeg|gif|svg|ico|woff|woff2|ttf|otf)$">
+        Header set Cache-Control "public, max-age=31536000, immutable"
+    </FilesMatch>
+
+    # One-month caching for CSS and JS
+    <FilesMatch "\.(css|js)$">
+        Header set Cache-Control "public, max-age=2592000"
+    </FilesMatch>
+
+    # Always revalidate HTML and JSON
+    <FilesMatch "\.(html|json)$">
+        Header set Cache-Control "no-cache, must-revalidate"
+    </FilesMatch>
+
+    # Security Headers
+    Header always set X-Frame-Options "SAMEORIGIN"
     Header set X-Content-Type-Options "nosniff"
-    
-    # Referrer Policy
     Header set Referrer-Policy "strict-origin-when-cross-origin"
-    
-    # Permissions Policy
     Header set Permissions-Policy "geolocation=(), microphone=(), camera=()"
 </IfModule>
 
 # Prevent Directory Browsing
 Options -Indexes
 
-# Custom Error Pages (optional)
+# Custom Error Pages
 ErrorDocument 404 /index.html
 ErrorDocument 500 /index.html
 
@@ -106,6 +116,8 @@ AddDefaultCharset UTF-8
 <IfModule mod_mime.c>
     AddType application/javascript js
     AddType text/css css
+    AddType image/webp webp
+    AddType image/x-icon ico
     AddType image/svg+xml svg svgz
     AddType application/json json
     AddType font/woff woff
