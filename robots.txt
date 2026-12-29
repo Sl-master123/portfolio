@@ -1,4 +1,4 @@
-# robots.txt for vikumkalhara.shop
+# robots.txt for vikumkalhara.com.lk
 
 User-agent: *
 Allow: /
@@ -13,7 +13,7 @@ Disallow: /admin/
 Disallow: /private/
 
 # Sitemap location
-Sitemap: https://vikumkalhara.shop/sitemap.xml
+Sitemap: https://vikumkalhara.com.lk/sitemap.xml
 
 # Crawl-delay (optional, helps with server load)
 Crawl-delay: 1

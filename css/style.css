@@ -4672,3 +4672,19 @@ input:focus-visible {
     transform: translateX(-50%) translateY(-8px);
   }
 }
+
+/* Surgical fixes: fast loader bar sync, chat badge hide toggle, touch-device cursor restore */
+.loader-progress {
+  animation-duration: 0.4s;
+}
+.chat-bot-btn.badge-hidden::after {
+  display: none !important;
+}
+@media (hover: none), (pointer: coarse) {
+  * {
+    cursor: auto !important;
+  }
+  .gaming-cursor {
+    display: none !important;
+  }
+}
